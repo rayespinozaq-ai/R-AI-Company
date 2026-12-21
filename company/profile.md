@@ -1,36 +1,72 @@
 # Company Profile
 
-> Every agent reads this first. Fill in the TODOs. The more specific, the better the team's work.
+> Every agent reads this first. Source for most of this page: https://www.trexcrush.com (checked 2026-12-21).
+> Items marked **(assumption)** were not on the site. The founder should confirm or correct them.
 
 ## Basics
-- **Company name:** R-AI Company
+- **Company name:** T-REX CRUSH (operated by D'Crusher LLC). "R-AI Company" is the name of the AI team that runs it.
 - **Founder:** TODO
-- **Website:** TODO
-- **Location / markets served:** TODO (e.g. Dallas–Fort Worth, US-wide, online)
-- **Stage:** TODO (idea / pre-revenue / early revenue / growing)
+- **Website:** https://www.trexcrush.com
+- **Public contact:** (469) 756-8851 · info@trexcrush.com · Mon–Fri, 8 AM–5 PM · Frisco, TX 75033
+- **Social:** Facebook, Instagram, LinkedIn (linked from the website footer)
+- **Location / markets served:** Dallas–Fort Worth Metroplex and North Texas: Dallas, Fort Worth, Frisco, Plano, McKinney, Arlington, Irving, Denton, Coppell, Garland, Mesquite, Rockwall, Rowlett and the surrounding area
+- **Stage:** Growing, with revenue. 120+ DFW customer sites since 2021.
 
 ## What we sell
-- **Offer(s):** TODO (product or service, in one sentence each)
-- **Price points:** TODO
-- **Why customers buy (core outcome):** TODO
-- **What makes us different:** TODO
+- **Offer:** Mobile dumpster compaction. We come to the customer's site and use a hydraulic boom to lower a heavy steel drum into their existing open-top roll-off dumpster. The drum crushes the waste in place in minutes. Same container, same spot, same hauler; the customer just needs pickups less often.
+- **Price points:**
+  - First crush: **free** on-site demo with the customer's own waste, no commitment
+  - Standard: **$125 per crush**, booked at least one day ahead, one crush per container
+  - Same-day: **$150 per crush**, subject to availability
+  - No contract. Prices are posted publicly.
+- **Why customers buy (core outcome):** Stop paying to haul air. Hauling costs can drop 20–50% depending on the waste, with **at least 20% off hauling guaranteed**.
+  - Example: 4 hauls/month cut to 2 at a $500 haul fee saves $1,000 in haul fees; minus $500 of crushes, that's about $500/month net, or $6,000/year.
+- **What makes us different:**
+  - We only compact. We don't haul or rent containers, so we never compete with the customer's current vendor.
+  - Compared with a stationary compactor: no equipment purchase, installation, electrical work or maintenance contract. Pay per service.
+  - Compared with adding dumpsters: no extra rental fees, no extra site space.
+  - Compared with switching haulers: a new hauler offers a different rate on the same problem.
+  - Minutes per crush, no container swap, crew keeps working.
+  - One team and one phone number across the whole Metroplex.
+  - Side benefits: cleaner sites with no overflowing containers, fewer trucks around crews, lower emissions (every avoided haul is a diesel round trip that doesn't happen).
+- **Honest limits (never overclaim):**
+  - Compaction does **not** lower disposal fees. Disposal is billed by weight; savings come from fewer hauls.
+  - Concrete, brick, dirt and aggregate don't compact. If a site's waste is mostly rubble, we say so instead of selling.
+  - Typical compaction is 30–80%, depending on the material.
 
 ## Ideal customer profile (ICP)
-- **Industry / type of business:** TODO
-- **Company size:** TODO
-- **Buyer role / title:** TODO
-- **Top 3 pains we solve:** TODO
-- **Buying triggers (when they need us):** TODO
-- **Disqualifiers (who we do NOT want):** TODO
+- **Industry / type of business:**
+  1. Construction and remodeling job sites (framing scrap, drywall offcuts, insulation, packaging, general debris)
+  2. Manufacturing and industrial plants (production scrap, pallets, plastic, cardboard)
+  3. Warehouses and distribution centers (cardboard, stretch film, pallets; often no room for another container)
+  4. Commercial property / facilities managers running multiple dumpsters
+- **Company size:** Any business with open-top roll-off dumpsters that fill up regularly. The best fit is **2+ hauls per month** per site, or several sites. **(assumption)**
+- **Buyer role / title:** Construction project manager or superintendent; operations manager (distribution centers); facilities manager (commercial properties); owner or GM at smaller firms. Taken from the roles named in testimonials on the website; who signs off on spend is an **(assumption)**.
+- **Top 3 pains we solve:**
+  1. Hauling bills that come back on every invoice, for containers that look full but are mostly air
+  2. Overflowing dumpsters and messy, unsafe sites
+  3. No room or budget for more containers or a stationary compactor
+- **Buying triggers (when they need us):** a new or large project starting; dumpsters overflowing or haul frequency rising; a hauler raising its rates; budget reviews or cost-cutting pushes; a site with no space for another container; sustainability or emissions goals. **(assumption, based on site messaging)**
+- **Disqualifiers (who we do NOT want):**
+  - Waste that is mostly concrete, brick, dirt or aggregate (from the website)
+  - Sites outside North Texas
+  - Sites that already run a stationary compactor, or that haul less than about once a month **(assumption)**
+
+## Proof we can use
+- 120+ DFW customer sites since 2021; 20% minimum hauling savings, guaranteed; 30–80% compaction depending on material.
+- Three 5-star testimonials on the website, attributed only by role: Construction Project Manager; Operations Manager, Distribution Center; Facilities Manager, Commercial Properties. **Customer names are kept private.** Never name a customer or write new testimonials.
 
 ## Competitors
-- TODO (name, link, how we're different)
+- **Status quo alternatives (from the website):** ordering more hauls, renting more dumpsters, buying or leasing a stationary compactor, switching haulers.
+- **Other mobile compaction services in DFW:** TODO. Scout can research this.
 
 ## Goals this quarter
-- TODO (e.g. 10 new customers, launch product X, $Y MRR)
+- TODO (e.g. X new recurring accounts, Y crushes per month, Z free demos booked)
 
 ## Tools we use
-- Email: TODO · CRM: TODO · Design: TODO · Accounting: TODO · Support inbox: TODO · Social: TODO
+- Phone: (469) 756-8851 · Email: info@trexcrush.com · Lead capture: website demo form
+- CRM: TODO · Accounting: QuickBooks **(assumption)** · Design: Canva **(assumption)** · Ads: Meta lead campaigns **(assumption)** · Social: Facebook, Instagram, LinkedIn · Support inbox: TODO
 
 ## Assumptions log
 Agents append assumptions they had to make here so the founder can confirm or correct them.
+- 2026-12-21 (front desk): buyer roles, buying triggers, best-fit volume (2+ hauls/month), some disqualifiers, and the QuickBooks/Canva/Meta tools are inferred, not confirmed.
