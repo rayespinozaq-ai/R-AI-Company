@@ -58,7 +58,15 @@
 
 ## Competitors
 - **Status quo alternatives (from the website):** ordering more hauls, renting more dumpsters, buying or leasing a stationary compactor, switching haulers.
-- **Other mobile compaction services in DFW:** TODO. Scout can research this.
+- **Full research:** `workspace/research/2026-12-21-dfw-compaction-competitors.md` (Scout, 2026-12-21; based on search snippets, some items unverified)
+- **Direct: mobile compaction in DFW**
+  - **Smash My Trash: Fort Worth and Dallas Northwest franchises** ([Curbwaste: SMT Fort Worth](https://curbwaste.com/company-profiles-network/smash-my-trash-fort-worth), [2024 press release: SMT Dallas NW](https://business.dptribune.com/dptribune/article/getnews-2024-6-19-smash-my-trash-announces-revolutionary-waste-management-process-helps-businesses-save-money)). National franchise, same no-hauling model, no public prices. **We differ:** prices posted ($125/crush), 20% savings guarantee, free first crush, one local team for the whole Metroplex instead of separate franchise territories.
+- **Same model, not in DFW today (could enter)**
+  - **Crushr** ([Entrepreneur listing](https://www.entrepreneur.com/franchises/directory/crushr/336812)). Houston-area (Conroe) unit only. **We differ:** local since 2021, 120+ DFW sites already.
+  - **Southern Crusher** (Houston; [directory](https://codeforphilly.org/people/SouthernCrusher)). **We differ:** local DFW coverage.
+- **Adjacent: stationary compactors and haulers**
+  - **WM** ([link](https://www.wm.com/us/en/location/tx/dallas/commercial-trash-service-dallas-tx)) and **Republic Services** ([link](https://www.republicservices.com/businesses/compactor-rental)). Compactor rental tied to hauling. **We differ:** no equipment, no install, and we earn nothing from hauls, so cutting hauls is the whole point.
+  - **Direct Compactor and Baler** ([link](https://www.curbwaste.com/company-profiles-network/direct-compactor-and-baler)), **Friend Equipment**, **Star Waste Equipment**, **Himes Service Co.**, **Fort Worth Compactors** (low-confidence site). Equipment sale, lease and service. **We differ:** no capital, space, power or maintenance contract; works on temporary job sites.
 
 ## Goals this quarter
 - TODO (e.g. X new recurring accounts, Y crushes per month, Z free demos booked)
@@ -69,4 +77,6 @@
 
 ## Assumptions log
 Agents append assumptions they had to make here so the founder can confirm or correct them.
+- 2026-12-21 (scout): competitor list built from web-search snippets only (WebFetch blocked). SMT DFW territories, status and pricing are unverified; founder to confirm from field experience.
 - 2026-12-21 (front desk): buyer roles, buying triggers, best-fit volume (2+ hauls/month), some disqualifiers, and the QuickBooks/Canva/Meta tools are inferred, not confirmed.
+- 2026-12-21 (atlas): the crew can only take a limited number of free first crush demos per week. The founder should set a cap before the campaign promotes the offer.
