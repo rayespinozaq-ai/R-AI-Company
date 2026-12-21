@@ -58,7 +58,7 @@ All of these are listed in `company/profile.md`.
 | **Instagram** | Before/after photos and crush video are our strongest asset, and this channel is built for visuals | A, B | Organic posts, carousel and Reel, plus Meta lead ads placement |
 | **LinkedIn** (company page) | Where PMs, ops managers, plant managers and facilities managers are | A, B, C, D | Organic B2B posts. No paid LinkedIn spend in this plan. |
 | **Website** (trexcrush.com) | Every CTA ends here, at the demo form | All | A "Free first crush" landing section (copy provided, built by forge or the web admin) |
-| **Email** | Warm contacts who already know us (past inquiries, existing customers with other sites) | All | One email in week 1 |
+| **Email** | Warm contacts who already know us (past inquiries; existing customers with other sites get standard $125 service, not a free crush) | All | One email in week 1 |
 | **Phone** | Secondary CTA on every piece: (469) 756-8851, Mon–Fri 8 AM–5 PM | All | Inbound only. We do not cold call as part of this plan. |
 
 ## 6. Budget assumptions: FOUNDER APPROVAL REQUIRED
@@ -99,7 +99,7 @@ Post times are suggestions: 7:00–7:30 AM CT on weekdays, when crews and manage
 ## 8. Assumptions (for the founder to confirm)
 
 1. KPI target of 20 demos booked in 4 weeks. No quarterly goals have been set.
-2. The free first crush is ongoing and applies **once per new site/container** (so an existing customer can get one for a new site). Please confirm. Because the offer is ongoing, the copy never uses deadline or "limited time" language.
+2. **Confirmed by founder 2026-12-21:** the free first crush is ongoing and is **once per customer, not per site**. Existing customers don't get another free crush for a new site; offer them standard $125 service. Because the offer is ongoing, the copy never uses deadline or "limited time" language.
 3. The "20% minimum hauling savings, guaranteed" claim is used exactly as the website states it. If the guarantee has conditions (minimum hauls per month, waste type, how it's measured), we need a short terms line or a link to the terms. Marked `[CONFIRM GUARANTEE TERMS]` in the copy.
 4. Meta lead ads at about $650 total are optional, and nothing gets spent without approval.
 5. The email goes only to contacts who have already been in touch with T-REX CRUSH (inquiries or customers). It needs the business's physical mailing address and an unsubscribe link, which CAN-SPAM requires. The founder should confirm the list source. If there's any doubt about consent, escalate before sending.

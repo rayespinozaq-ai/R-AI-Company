@@ -387,7 +387,7 @@ Use these to adapt any post above for a different segment. They're all one-liner
 
 ## §4 Email to warm contacts · Wed Jan 6
 
-**Send to:** past inquiries that didn't book, plus existing customers (for their other sites). Only contacts who have been in touch with us before. **[CONFIRM list source and consent.]** Add the physical mailing address and an unsubscribe link in the footer (CAN-SPAM).
+**Send to:** past inquiries that didn't book, plus existing customers (for their other sites; they've already had their free crush, so offer standard $125 service, not a free one). Only contacts who have been in touch with us before. **[CONFIRM list source and consent.]** Add the physical mailing address and an unsubscribe link in the footer (CAN-SPAM).
 
 - **Subject A:** Your first crush is on us *(25)*
 - **Subject B:** Are you paying to haul air? *(27)*
@@ -423,7 +423,7 @@ T-REX CRUSH · Frisco, TX
 
 **Existing-customer line (swap in for the second paragraph when sending to current customers):**
 ```
-Thanks for crushing with us. If you've got another site starting up this year, the first crush there is on us too. [CONFIRM: free first crush applies per new site]
+Thanks for crushing with us. If you've got another site starting up this year, we can crush there too: $125 flat, booked a day ahead, same hauler.
 ```
 
 **P.S. option:**

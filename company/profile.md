@@ -15,7 +15,7 @@
 ## What we sell
 - **Offer:** Mobile dumpster compaction. We come to the customer's site and use a hydraulic boom to lower a heavy steel drum into their existing open-top roll-off dumpster. The drum crushes the waste in place in minutes. Same container, same spot, same hauler; the customer just needs pickups less often.
 - **Price points:**
-  - First crush: **free** on-site demo with the customer's own waste, no commitment
+  - First crush: **free** on-site demo with the customer's own waste, no commitment. **Once per customer, not per site** (confirmed by founder 2026-12-21).
   - Standard: **$125 per crush**, booked at least one day ahead, one crush per container
   - Same-day: **$150 per crush**, subject to availability
   - No contract. Prices are posted publicly.
