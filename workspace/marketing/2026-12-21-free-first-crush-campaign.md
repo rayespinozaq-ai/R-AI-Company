@@ -4,7 +4,7 @@
 - **Date drafted:** 2026-12-21
 - **Campaign window:** Monday 2027-01-04 to Sunday 2027-01-31 (4 weeks)
 - **Copy file:** `workspace/marketing/2026-12-21-free-first-crush-copy.md`
-- **Sources:** `company/profile.md` and `company/brand.md` (both built from https://www.trexcrush.com, checked 2026-12-21). No outside market research exists yet in `workspace/research/`, and there are no past campaigns in `workspace/marketing/`.
+- **Sources:** `company/profile.md` and `company/brand.md` (both built from https://www.trexcrush.com, checked 2026-12-21). Competitor research: `workspace/research/2026-12-21-dfw-compaction-competitors.md` (Scout, 2026-12-21; this drove the positioning update in section 3). No past campaigns in `workspace/marketing/`.
 - **Status:** DRAFT. Nothing here gets posted, sent, scheduled or paid for until the founder approves it.
 
 ---
@@ -34,7 +34,9 @@ From the ICP in `company/profile.md`. Best fit is a site with **2+ hauls per mon
 
 ## 3. Core message (one line)
 
-**Your dumpster looks full long before it is. We'll crush it on your site for free so you can see how many hauls you'd skip. Same container, same hauler.**
+**Your dumpster looks full long before it is. We'll crush it on your site for free, then it's $125 flat per crush with no contract and at least 20% off hauling, guaranteed. Same container, same hauler.**
+
+> **Positioning update (2026-12-21):** Scout's competitor research (`workspace/research/2026-12-21-dfw-compaction-competitors.md`, section 2) found that another mobile-compaction company also advertises a free crush in other markets. The free first crush alone doesn't set us apart anymore. It stays as the primary CTA, but every social post, both Meta lead ads, the email and the website section now pair it with what does set us apart: **$125 flat per crush, posted publicly, no contract ($150 same-day)** and **at least 20% off hauling, guaranteed** `[CONFIRM GUARANTEE TERMS]`, backed by **local since 2021, 120+ DFW sites**. When space is tight, the order is free first crush, then $125 flat, then 20% guaranteed. Competitors are never named in copy. The honest-limits rules still apply: 20% is a hauling guarantee, not a disposal saving, and 30–80% is compaction volume, not money saved. The free first crush is once per customer, not per site. *Previous core message: "...We'll crush it on your site for free so you can see how many hauls you'd skip. Same container, same hauler."*
 
 Proof we're allowed to use (and nothing else): 120+ DFW sites since 2021 · at least 20% off hauling, guaranteed · $125 flat per crush · first crush free · 30–80% compaction depending on material (this is volume, **not** money saved).
 
