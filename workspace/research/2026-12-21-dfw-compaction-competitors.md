@@ -15,7 +15,7 @@
 **The direct field in DFW is small: one franchise brand, Smash My Trash (SMT), with at least two DFW territories.**
 
 1. **Smash My Trash (SMT)** is the only *verified* mobile on-site compaction competitor in DFW. It has at least two franchise territories here: **SMT Fort Worth** ([Curbwaste profile](https://curbwaste.com/company-profiles-network/smash-my-trash-fort-worth)) and **SMT Dallas Northwest**, which put out a June 2024 press release ([DP Tribune / GetNews](https://business.dptribune.com/dptribune/article/getnews-2024-6-19-smash-my-trash-announces-revolutionary-waste-management-process-helps-businesses-save-money)). It is a national franchise (claims "160+ locations"). It publishes no prices. I found no DFW reviews.
-2. **Crushr** (a national mobile-compaction franchise) and **Southern Crusher** run the same model, but I found them only in the **Houston** area. Neither shows any DFW presence. Both are potential entrants, not current competitors.
+2. **Crushr** (a national mobile-compaction franchise) is a **direct competitor, confirmed by the founder on 2026-12-21**. Web search found only a Houston-area (Conroe) unit, so where it operates in DFW is still unverified. **Southern Crusher** runs the same model and was found only in Houston; it remains a potential entrant.
 3. **The bigger competitive pressure is adjacent**: stationary compactor vendors (WM, Republic Services, Direct Compactor & Baler, Friend Equipment, Star Waste Equipment, Himes Service Co.) and the status quo of ordering more hauls. None of them publish DFW compactor prices.
 4. **T-REX CRUSH's clearest edge: it posts prices publicly ($125 / $150 per crush, free first crush, no contract, 20% hauling savings guarantee).** No competitor I found publishes per-service pricing or a savings guarantee. Its other edge is being a single locally owned operator covering the whole Metroplex. SMT splits DFW into separately owned franchise territories.
 
@@ -28,7 +28,7 @@
 | 1 | Smash My Trash – Fort Worth (franchise) | Direct | [curbwaste.com profile](https://curbwaste.com/company-profiles-network/smash-my-trash-fort-worth) | Fort Worth area | Mobile "Smash Truck" compacts open-top roll-offs on site | None found | None found | **5** |
 | 2 | Smash My Trash – Dallas Northwest (franchise) | Direct | [2024 press release](https://business.dptribune.com/dptribune/article/getnews-2024-6-19-smash-my-trash-announces-revolutionary-waste-management-process-helps-businesses-save-money) | NW Dallas (exact territory unverified) | Same as above | None found | None found | **5** |
 | 3 | Smash My Trash (franchisor / other territories) | Direct (potential more DFW units) | [Entrepreneur directory](https://entrepreneur.com/franchises/directory/smash-my-trash/335955) | National. Another directory lists Dallas as a "sold-out" market (unverified) | Franchise network | None (franchise fee only) | BBB listings for other territories only | 4 |
-| 4 | Crushr | Direct (not in DFW) | [Entrepreneur directory](https://www.entrepreneur.com/franchises/directory/crushr/336812) · franchise site reported as dumpstercrushr.com | Conroe/The Woodlands (Houston). No DFW unit found | Patented mobile compaction truck | None found | None found | 2 |
+| 4 | Crushr | Direct (founder-confirmed competitor; DFW footprint unverified) | [Entrepreneur directory](https://www.entrepreneur.com/franchises/directory/crushr/336812) · franchise site reported as dumpstercrushr.com | Conroe/The Woodlands (Houston). No DFW unit found | Patented mobile compaction truck | None found | None found | 2 |
 | 5 | Southern Crusher | Direct (not in DFW) | [directory profile](https://codeforphilly.org/people/SouthernCrusher) | Houston | On-site roll-off compaction, "6,000 lbs of pressure", "40–60%" | None found | None found | 1 |
 | 6 | WM (Waste Management) | Adjacent: hauler + compactors | [wm.com Dallas commercial](https://www.wm.com/us/en/location/tx/dallas/commercial-trash-service-dallas-tx) | All DFW | Stationary electric compactors 2–40 yd, purchase/rent, hauling | Quote only | Not checked for compactors | 3 |
 | 7 | Republic Services | Adjacent: hauler + compactors | [republicservices.com compactor rental](https://www.republicservices.com/businesses/compactor-rental) | DFW (1,400+ N. Texas staff per [Recycling Today](https://www.recyclingtoday.com/article/republic-services-opens-hauling-facility-north-texas/)) | Self-contained 30/34/35 yd, vertical 3–8 yd, 2-yd stationary; 24/7 monitoring | Quote only | Not checked | 3 |
@@ -75,7 +75,8 @@ Threat score is Scout's judgment: 5 = sells the same thing to the same buyer in 
   5. **Free first crush** on the customer's own waste. I found no free demo offer from SMT (unverified either way).
   6. **Honesty on limits** (no disposal-fee savings, rubble doesn't compact) builds trust against bigger percentage claims.
 
-### 2. Crushr (national franchise; Houston-area unit)
+### 2. Crushr (national franchise; direct competitor per founder)
+- **Founder note (2026-12-21):** the founder confirms Crushr is a competitor. Treat it as direct, not just a potential entrant. Next step: find out which DFW areas it serves and what it charges.
 - **What they sell:** "Patented mobile compaction truck that replaces costly hauls." It compacts trash inside existing containers on site ([IFPG](https://www.ifpg.org/top-franchises/crushr), [Terrapinn exhibitor page](https://www.terrapinn.com/conference/home-delivery-world/exhibitor-crushr.stm)). Checked 2026-12-21.
 - **Texas presence:** One unit opened June 2022 in **Conroe / The Woodlands** ([Community Impact](https://communityimpact.com/houston/the-woodlands/business/2022/06/01/compacting-service-crushr-opened-in-june-in-conroe-the-woodlands-area)). **No DFW unit found.** Entrepreneur lists Texas among states where it seeks franchisees ([Entrepreneur](https://www.entrepreneur.com/franchises/directory/crushr/336812)). So it could enter DFW.
 - **Pricing:** Not public. Volume claims vary: "up to 40%" in a Columbia SC launch notice ([Who's On The Move](https://whosonthemove.com/?p=450505)); other listings say up to 75–80%.
@@ -141,7 +142,7 @@ Threat score is Scout's judgment: 5 = sells the same thing to the same buyer in 
 4. **Free "hauling invoice audit" as a lead magnet.** Fort Worth Compactors uses hauling audits to sell equipment. T-REX CRUSH can offer "send us 3 months of haul invoices, we'll show your break-even crush schedule," paired with the free first crush. *(Nova; founder to approve offer.)*
 5. **Match SMT's ESG story with honest, local numbers.** SMT uses a Trinity Consultants study and trade-press sponsored posts to sell emissions savings. T-REX CRUSH can publish its own "hauls avoided in DFW since 2021" counter (if the founder has the data) without overclaiming. *(Nova; needs data from founder.)*
 6. **Hauler and equipment-vendor partnerships.** Haulers that can't keep up (Ranger, Reliable, independents) and compactor vendors whose customers have temporary overflow could refer crushes. T-REX CRUSH never takes their hauls. *(Hunter; founder decision.)*
-7. **Pre-empt Crushr / Southern Crusher expansion north from Houston** by building reviews: Google review count, BBB profile, case studies by role (no customer names). A new entrant has to beat visible local proof. *(Echo/Nova.)*
+7. **Out-position Crushr now, and pre-empt Southern Crusher expansion north from Houston** by building reviews: Google review count, BBB profile, case studies by role (no customer names). A new entrant has to beat visible local proof. *(Echo/Nova.)*
 
 ---
 
@@ -158,7 +159,7 @@ Threat score is Scout's judgment: 5 = sells the same thing to the same buyer in 
 ## Unverified / could not confirm
 - SMT DFW territory boundaries, current operating status, pricing, contract terms, and any DFW reviews.
 - Whether SMT has additional DFW territories ("Dallas sold out" claim).
-- Crushr's current unit count and any plans for DFW.
+- Crushr's current unit count, its DFW service area and its pricing. The founder confirms it competes with us.
 - Southern Crusher's legitimacy and service area (low-confidence directory host).
 - Fort Worth Compactors and Ranger Waste `pages.dev` sites: real businesses or not.
 - Texas Disposal Systems compactor coverage in DFW.

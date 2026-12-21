@@ -62,7 +62,7 @@
 - **Direct: mobile compaction in DFW**
   - **Smash My Trash: Fort Worth and Dallas Northwest franchises** ([Curbwaste: SMT Fort Worth](https://curbwaste.com/company-profiles-network/smash-my-trash-fort-worth), [2024 press release: SMT Dallas NW](https://business.dptribune.com/dptribune/article/getnews-2024-6-19-smash-my-trash-announces-revolutionary-waste-management-process-helps-businesses-save-money)). National franchise, same no-hauling model, no public prices. **We differ:** prices posted ($125/crush), 20% savings guarantee, free first crush, one local team for the whole Metroplex instead of separate franchise territories.
 - **Same model, not in DFW today (could enter)**
-  - **Crushr** ([Entrepreneur listing](https://www.entrepreneur.com/franchises/directory/crushr/336812)). Houston-area (Conroe) unit only. **We differ:** local since 2021, 120+ DFW sites already.
+  - **Crushr** ([Entrepreneur listing](https://www.entrepreneur.com/franchises/directory/crushr/336812)). **Direct competitor (confirmed by founder 2026-12-21).** Scout's web search found only a Houston-area (Conroe) unit, so its DFW footprint is still unverified. **We differ:** posted prices and a 20% savings guarantee, local since 2021, 120+ DFW sites already.
   - **Southern Crusher** (Houston; [directory](https://codeforphilly.org/people/SouthernCrusher)). **We differ:** local DFW coverage.
 - **Adjacent: stationary compactors and haulers**
   - **WM** ([link](https://www.wm.com/us/en/location/tx/dallas/commercial-trash-service-dallas-tx)) and **Republic Services** ([link](https://www.republicservices.com/businesses/compactor-rental)). Compactor rental tied to hauling. **We differ:** no equipment, no install, and we earn nothing from hauls, so cutting hauls is the whole point.
